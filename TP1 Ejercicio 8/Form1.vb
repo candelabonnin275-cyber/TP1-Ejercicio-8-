@@ -10,16 +10,35 @@
         If Numero1 > Numero2 Then
             If Numero1 > Numero3 Then
                 If Numero2 > Numero3 Then
-                    lblMostrar1.Text = Numero1 & Numero2 & Numero3
-                Else lblMostrar1.Text = Numero1 & Numero3 & Numero2
+                    lblMostrar1.Text = Numero1
+                    lblMostrar2.Text = Numero2
+                    lblMostrar3.Text = Numero3
+                Else lblMostrar1.Text = Numero1
+                    lblMostrar2.Text = Numero3
+                    lblMostrar3.Text = Numero2
                 End If
             Else
-                lblMostrar1.Text = Numero3 & Numero1 & Numero2
+                lblMostrar1.Text = Numero3
+                lblMostrar2.Text = Numero1
+                lblMostrar3.Text = Numero2
+            End If
+        Else
+            If Numero2 > Numero3 Then
+                If Numero1 > Numero3 Then
+                    lblMostrar1.Text = Numero2
+                    lblMostrar2.Text = Numero1
+                    lblMostrar3.Text = Numero3
+
+                Else
+                    lblMostrar1.Text = Numero2
+                    lblMostrar2.Text = Numero3
+                    lblMostrar3.Text = Numero1
+                End If
+            Else
+                lblMostrar1.Text = Numero3
+                lblMostrar2.Text = Numero2
+                lblMostrar3.Text = Numero1
             End If
         End If
-    End Sub
-
-    Private Sub lblMostrar_Click(sender As Object, e As EventArgs) Handles lblMostrar1.Click
-
     End Sub
 End Class
